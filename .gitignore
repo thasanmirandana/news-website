@@ -1,0 +1,6 @@
+assets/uploads/*
+!assets/uploads/.gitkeep
+setup.php
+config/db.php
+*.log
+.DS_Store
